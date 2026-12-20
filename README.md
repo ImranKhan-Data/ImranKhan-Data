@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Imran Khan
 
-<!--
-**ImranKhan-Data/ImranKhan-Data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.Sc. Web & Data Science student at Universität Koblenz, based in Frankfurt am Main. I enjoy turning raw data into clear numbers that help people decide: cleaning data with SQL, building reports in Excel and dashboards in Power BI.
 
-Here are some ideas to get you started:
+**Currently looking for:** Werkstudent roles in BI and Reporting, Data Analysis or Controlling in Frankfurt / Rhine-Main.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+### [E-commerce Controlling & KPI Dashboard](https://github.com/ImranKhan-Data/ecommerce-controlling-dashboard)
+
+SQL, Excel and Power BI on about 100,000 real e-commerce orders: data quality checks, a star schema, KPIs, a 2018 budget vs actual analysis and a KPI dashboard.
+
+[![Dashboard](https://raw.githubusercontent.com/ImranKhan-Data/ecommerce-controlling-dashboard/main/docs/screenshots/powerbi_dashboard.png)](https://github.com/ImranKhan-Data/ecommerce-controlling-dashboard)
+
+## Skills
+
+| Area | What I use |
+|---|---|
+| Data analysis | SQL (joins, CTEs, window functions), data cleaning and quality checks |
+| Reporting and BI | Excel (SUMIFS, budget vs actual, conditional formatting), Power BI (data model, DAX basics) |
+| Programming | Python, Git, VS Code |
+
+## Education
+
+| Degree | University |
+|---|---|
+| M.Sc. Web & Data Science (since 2025) | Universität Koblenz |
+| B.Eng. Computer Engineering (2023) | BUITEMS, Pakistan |
+
+## Languages
+
+English (C1) · German (B1, working towards B2) · Urdu (native)
