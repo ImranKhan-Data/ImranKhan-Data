@@ -16,6 +16,8 @@ SQL, Excel and Power BI on about 100,000 real e-commerce orders: data quality ch
 
 One Python command turns about 1 million raw sales lines into an Excel report and an HTML dashboard: data quality checks, KPIs, and price, volume and mix analysis, with tests and GitHub Actions. Built with AI assistance.
 
+[![Sales dashboard](https://raw.githubusercontent.com/ImranKhan-Data/excel-report-automation/main/docs/screenshots/preview.png)](https://github.com/ImranKhan-Data/excel-report-automation)
+
 ## Skills
 
 | Area | What I use |
