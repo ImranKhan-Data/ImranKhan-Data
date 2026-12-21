@@ -4,13 +4,17 @@ M.Sc. Web & Data Science student at Universität Koblenz, based in Frankfurt am 
 
 **Currently looking for:** Werkstudent roles in BI and Reporting, Data Analysis or Controlling in Frankfurt / Rhine-Main.
 
-## Featured project
+## Featured projects
 
 ### [E-commerce Controlling & KPI Dashboard](https://github.com/ImranKhan-Data/ecommerce-controlling-dashboard)
 
 SQL, Excel and Power BI on about 100,000 real e-commerce orders: data quality checks, a star schema, KPIs, a 2018 budget vs actual analysis and a KPI dashboard.
 
 [![Dashboard](https://raw.githubusercontent.com/ImranKhan-Data/ecommerce-controlling-dashboard/main/docs/screenshots/powerbi_dashboard.png)](https://github.com/ImranKhan-Data/ecommerce-controlling-dashboard)
+
+### [Automated Sales Variance Reporting](https://github.com/ImranKhan-Data/excel-report-automation)
+
+One Python command turns about 1 million raw sales lines into an Excel report and an HTML dashboard: data quality checks, KPIs, and price, volume and mix analysis, with tests and GitHub Actions. Built with AI assistance.
 
 ## Skills
 
