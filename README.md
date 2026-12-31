@@ -18,6 +18,12 @@ One Python command turns about 1 million raw sales lines into an Excel report an
 
 [![Sales dashboard](https://raw.githubusercontent.com/ImranKhan-Data/excel-report-automation/main/docs/screenshots/preview.png)](https://github.com/ImranKhan-Data/excel-report-automation)
 
+### [Train Punctuality at Frankfurt Hbf](https://github.com/ImranKhan-Data/frankfurt-train-punctuality)
+
+One year of real train data (about 700,000 stops), filtered and cleaned with DuckDB and SQL, shown in an interactive Streamlit dashboard. Result: 75.1% of stops were punctual, long distance trains only 53.6%. Built with AI assistance.
+
+[![Train punctuality dashboard](https://raw.githubusercontent.com/ImranKhan-Data/frankfurt-train-punctuality/main/docs/screenshots/dashboard.png)](https://github.com/ImranKhan-Data/frankfurt-train-punctuality)
+
 ## Skills
 
 | Area | What I use |
