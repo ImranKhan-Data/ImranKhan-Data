@@ -53,4 +53,8 @@ I'm an M.Sc. Web & Data Science student at Universität Koblenz, based in Frankf
 | M.Sc. Web & Data Science | Universität Koblenz | 2025 to 2027 (expected) |
 | B.Eng. Computer Engineering | BUITEMS, Pakistan | 2023 |
 
+## 🐍 My Contribution Graph
+
+<img src="https://raw.githubusercontent.com/ImranKhan-Data/ImranKhan-Data/output/snake.svg" width="100%" alt="A snake eating my GitHub contribution graph"/>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f3a,100:0071e3&height=100&section=footer" width="100%" alt=""/>
