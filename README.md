@@ -1,44 +1,56 @@
-# Hi, I'm Imran Khan
+<div align="center">
 
-M.Sc. Web & Data Science student at Universität Koblenz, based in Frankfurt am Main. I enjoy turning raw data into clear numbers that help people decide: cleaning data with SQL, building reports in Excel and dashboards in Power BI.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f3a,100:0071e3&height=190&section=header&text=Imran%20Khan&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Data%20Analysis%20%C2%B7%20BI%20and%20Reporting%20%C2%B7%20Controlling&descSize=17&descAlignY=60" width="100%" alt="Imran Khan"/>
 
-**Currently looking for:** Werkstudent roles in BI and Reporting, Data Analysis or Controlling in Frankfurt / Rhine-Main.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=0071E3&center=true&vCenter=true&width=600&lines=Data+Analysis+and+Reporting;SQL+%C2%B7+Excel+%C2%B7+Power+BI+%C2%B7+Python;Open+to+Werkstudent+roles+in+Frankfurt" alt="Data Analysis and Reporting"/>
 
-## Featured projects
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/imran-khan-data-analytics)
 
-### [Train Punctuality at Frankfurt Hbf](https://github.com/ImranKhan-Data/frankfurt-train-punctuality)
+</div>
 
-One year of real train data (about 700,000 stops), filtered and cleaned with DuckDB and SQL, shown in an interactive Streamlit dashboard. Result: 75.1% of stops were punctual, long distance trains only 53.6%. Built with AI assistance.
+## 📊 Projects in Numbers
 
-[![Train punctuality dashboard](https://raw.githubusercontent.com/ImranKhan-Data/frankfurt-train-punctuality/main/docs/screenshots/dashboard.png)](https://github.com/ImranKhan-Data/frankfurt-train-punctuality)
+| 🚆 Train data | 🛒 E-commerce | 📈 Sales reporting |
+|:---:|:---:|:---:|
+| **697,000+** train stops analysed | **96,000+** delivered orders | **1 million** sales lines |
 
-### [E-commerce Controlling & KPI Dashboard](https://github.com/ImranKhan-Data/ecommerce-controlling-dashboard)
+## 👋 About Me
 
-SQL, Excel and Power BI on about 100,000 real e-commerce orders: data quality checks, a star schema, KPIs, a 2018 budget vs actual analysis and a KPI dashboard.
+I'm an M.Sc. Web & Data Science student at Universität Koblenz, based in Frankfurt am Main, with a B.Eng. in Computer Engineering. My focus is data analysis, reporting and controlling.
 
-[![Dashboard](https://raw.githubusercontent.com/ImranKhan-Data/ecommerce-controlling-dashboard/main/docs/screenshots/powerbi_dashboard.png)](https://github.com/ImranKhan-Data/ecommerce-controlling-dashboard)
+🎯 **Looking for:** Werkstudent roles in BI and Reporting, Data Analysis or Controlling in Frankfurt / Rhine-Main
 
-### [Automated Sales Variance Reporting](https://github.com/ImranKhan-Data/excel-report-automation)
+## 🗣️ Languages
 
-One Python command turns about 1 million raw sales lines into an Excel report and an HTML dashboard: data quality checks, KPIs, and price, volume and mix analysis, with tests and GitHub Actions. Built with AI assistance.
+**English** (C1) · **German** (telc B1 certified, B2 in progress) · **Urdu** (native)
 
-[![Sales dashboard](https://raw.githubusercontent.com/ImranKhan-Data/excel-report-automation/main/docs/screenshots/preview.png)](https://github.com/ImranKhan-Data/excel-report-automation)
+## 🛠️ Tech Stack
 
-## Skills
+**Data & Reporting**
 
-| Area | What I use |
-|---|---|
-| Data analysis | SQL (joins, CTEs, window functions), data cleaning and quality checks |
-| Reporting and BI | Excel (SUMIFS, budget vs actual, conditional formatting), Power BI (data model, DAX basics) |
-| Programming | Python, Git, VS Code |
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
 
-## Education
+**Programming & Tools**
 
-| Degree | University |
-|---|---|
-| M.Sc. Web & Data Science (since 2025) | Universität Koblenz |
-| B.Eng. Computer Engineering (2023) | BUITEMS, Pakistan |
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-## Languages
+**Currently learning**
 
-English (C1) · German (B1, working towards B2) · Urdu (native)
+![DuckDB](https://img.shields.io/badge/DuckDB-555555?style=flat-square&logo=duckdb&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-555555?style=flat-square&logo=streamlit&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-555555?style=flat-square&logo=plotly&logoColor=white)
+
+## 🚀 Featured Projects
+
+| Project | What it does | Tools |
+|---|---|---|
+| [**Train Punctuality Frankfurt Hbf**](https://github.com/ImranKhan-Data/frankfurt-train-punctuality) | One year of train data: 75.1% of stops punctual, long distance only 53.6%. Built with AI assistance. | DuckDB, SQL, Streamlit |
+| [**E-commerce Controlling Dashboard**](https://github.com/ImranKhan-Data/ecommerce-controlling-dashboard) | Data quality checks, star schema, KPIs and budget vs actual | SQL, Excel, Power BI |
+| [**Sales Variance Reporting**](https://github.com/ImranKhan-Data/excel-report-automation) | Monthly report with price, volume and mix analysis. Built with AI assistance. | Python, Excel |
+
+## 🎓 Education
+
+| Degree | University | Year |
+|---|---|---|
+| M.Sc. Web & Data Science | Universität Koblenz | 2025 to 2027 (expected) |
+| B.Eng. Computer Engineering | BUITEMS, Pakistan | 2023 |
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f3a,100:0071e3&height=100&section=footer" width="100%" alt=""/>
